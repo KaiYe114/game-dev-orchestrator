@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.1",
+  "project_name": "",
+  "runtime_devices": [
+    "Android",
+    "iOS"
+  ],
+  "engine": "cocos",
+  "engine_version": "",
+  "release_channels": [
+    "wechat"
+  ],
+  "dimension": "2d",
+  "art_style": "",
+  "genres": [
+    "management"
+  ],
+  "perspective": "",
+  "input_methods": [],
+  "network": "offline",
+  "target_players": "",
+  "scope": "",
+  "business_model": "",
+  "content_generation": "",
+  "resources": {
+    "hardware": "",
+    "budget": "",
+    "ai_tools": [],
+    "external_upload_policy": "ask",
+    "paid_api_policy": "ask"
+  },
+  "stage": "concept",
+  "tasks": [
+    "design",
+    "2d"
+  ],
+  "known_decisions": [],
+  "open_questions": [],
+  "non_goals": [],
+  "evidence": [],
+  "workflow_mode": "prototype",
+  "tools_available": [],
+  "iteration_budget": {
+    "max_passes": null,
+    "max_minutes": null,
+    "allow_paid_api": false
+  }
+}

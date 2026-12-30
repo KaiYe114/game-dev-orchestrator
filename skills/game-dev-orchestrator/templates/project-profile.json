@@ -1,0 +1,38 @@
+{
+  "schema_version": "1.1",
+  "project_name": "",
+  "runtime_devices": [],
+  "engine": "unknown",
+  "engine_version": "",
+  "release_channels": [],
+  "dimension": "unknown",
+  "art_style": "",
+  "genres": [],
+  "perspective": "",
+  "input_methods": [],
+  "network": "unknown",
+  "target_players": "",
+  "scope": "",
+  "business_model": "",
+  "content_generation": "",
+  "resources": {
+    "hardware": "",
+    "budget": "",
+    "ai_tools": [],
+    "external_upload_policy": "ask",
+    "paid_api_policy": "ask"
+  },
+  "stage": "unknown",
+  "tasks": [],
+  "known_decisions": [],
+  "open_questions": [],
+  "non_goals": [],
+  "evidence": [],
+  "workflow_mode": "unknown",
+  "tools_available": [],
+  "iteration_budget": {
+    "max_passes": null,
+    "max_minutes": null,
+    "allow_paid_api": false
+  }
+}

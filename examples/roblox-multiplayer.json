@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.1",
+  "project_name": "",
+  "runtime_devices": [
+    "PC",
+    "mobile"
+  ],
+  "engine": "roblox",
+  "engine_version": "",
+  "release_channels": [
+    "roblox"
+  ],
+  "dimension": "3d",
+  "art_style": "",
+  "genres": [
+    "action"
+  ],
+  "perspective": "",
+  "input_methods": [],
+  "network": "online",
+  "target_players": "",
+  "scope": "",
+  "business_model": "",
+  "content_generation": "",
+  "resources": {
+    "hardware": "",
+    "budget": "",
+    "ai_tools": [],
+    "external_upload_policy": "ask",
+    "paid_api_policy": "ask"
+  },
+  "stage": "prototype",
+  "tasks": [
+    "network",
+    "gameplay",
+    "qa"
+  ],
+  "known_decisions": [],
+  "open_questions": [],
+  "non_goals": [],
+  "evidence": [],
+  "workflow_mode": "resume",
+  "tools_available": [],
+  "iteration_budget": {
+    "max_passes": null,
+    "max_minutes": null,
+    "allow_paid_api": false
+  }
+}

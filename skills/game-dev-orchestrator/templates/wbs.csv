@@ -1,0 +1,3 @@
+id,parent_id,milestone,task_title,priority,dependencies,input,primary_tools,alternatives,prompt,steps,outputs,acceptance,owner,status,evidence,blocker
+C14,CHARACTER_3D,M2,骨架定位,P0,,已验收低模,Blender Rigify,复用已验收骨架,使用角色模型逐骨对齐生成可编辑骨架并保留原件,对齐Meta-Rig及变形骨检查,可编辑blend,关节轴与比例一致,,READY,,
+C15,CHARACTER_3D,M2,蒙皮和权重精修,P0,C14,通过的骨架和低模,Blender,权重转移,基于骨架自动权重并精修肩肘膝衣物不得破坏原始网格,自动权重后逐部位Weight Paint,可编辑blend及姿态录像,抬手弯肘深蹲无严重变形并通过引擎测试,,READY,,
