@@ -1,5 +1,7 @@
 # AI 游戏研发总控 Skill
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 [English](README.md) · [Skill 入口](skills/game-dev-orchestrator/SKILL.md) · [示例](examples/) · [更新日志](CHANGELOG.md)
 
 **给零基础游戏开发者的 AI 研发导师。** 如果想独立开发一款游戏，却不知道从哪里开始、该用哪些工具、如何写具体提示词，可以让一个 Agent 按自然生产工序带你推进。不需要先学习游戏公司的岗位分工，也不需要管理一堆子 Agent。
@@ -64,3 +66,7 @@ python -m unittest discover -s skills/game-dev-orchestrator/scripts -p "test_*.p
 ```
 
 实际测试边界见 [VALIDATION.md](VALIDATION.md)。欢迎通过 Issues 提交建议或 [贡献](CONTRIBUTING.md)。不要上传未公开的游戏素材、账号凭证或私人项目文件；第三方工具、素材及平台适用各自许可。
+
+## 开源许可
+
+本 Skill 的原创文档与辅助代码采用 [MIT License](LICENSE)；第三方工具及引用资源继续适用各自的许可。
