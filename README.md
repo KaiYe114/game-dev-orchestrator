@@ -1,5 +1,7 @@
 # Game Dev Orchestrator 🎮
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 [简体中文](README.zh-CN.md) · [Skill entrypoint](skills/game-dev-orchestrator/SKILL.md) · [Examples](examples/) · [Changelog](CHANGELOG.md)
 
 An AI game development mentor for beginners and solo indie developers. Turn a rough idea into a playable game through **a single, continuous, tool-aware workflow** instead of managing a virtual studio full of separate roles.
@@ -96,3 +98,7 @@ One mentor, no department walls. Reuse existing files and decisions. Explain unf
 See [CONTRIBUTING.md](CONTRIBUTING.md). Report an incorrect route, unclear instruction, missing workflow, or broken tool reference with a minimal anonymized example. Never include secrets, private repository material, or third-party assets without permission.
 
 Third-party products and references remain subject to their own terms and licenses. They are not bundled or endorsed.
+
+## License
+
+[MIT](LICENSE). The original skill and helper code may be reused under the MIT terms; linked third-party resources keep their own licenses.
