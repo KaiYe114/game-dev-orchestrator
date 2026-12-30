@@ -1,6 +1,6 @@
 # Changelog
 
-## v0.2.0 — Initial public release candidate
+## v0.2.0 — Initial public release (2026-12-31)
 
 - Beginner-first natural workflow without mandatory studio roles.
 - Dynamic question-led intake and independent context dimensions.
