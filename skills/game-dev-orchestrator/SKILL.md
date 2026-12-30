@@ -1,6 +1,6 @@
 ---
 name: game-dev-orchestrator
-description: 面向零基础和独立开发者的 AI 游戏研发导师，通过动态问答、多维路由与渐进式披露，按自然 SOP 从创意、玩法、2D/3D美术和引擎开发推进到试玩、优化及上线。每一步解释工具、给可直接用的提示词、交付物与验收；适用于新建、接手、原型、专项修复与发布计划。
+description: 面向零基础和独立开发者的 AI 游戏研发导师，通过动态问答、多维路由与渐进式披露，按自然 SOP 从创意、玩法、2D/3D美术和引擎开发推进到试玩、优化及上线。每一步解释工具、给可直接用的提示词、交付物与验收；适用于新建、接手、原型、专项修复与发布计划。 AI game development mentor and production workflow for beginner and solo indie developers: game design, 2D/3D assets, engine integration, playtesting, optimization, release, and handoff.
 ---
 
 # AI 游戏研发导师 / Game Dev Orchestrator
